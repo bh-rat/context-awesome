@@ -1,6 +1,8 @@
 # context-awesome : awesome references for your agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 [![MCP Server](https://img.shields.io/badge/MCP-Server-blue)](https://modelcontextprotocol.io)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bh-rat-context-awesome-baa4e42d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bh-rat-context-awesome-baa4e42d)
+
 
 A Model Context Protocol (MCP) server that provides access to all the curated awesome lists and their items. It can provide the best resources for your agent from sections of the 8500+ awesome lists on github and more then 1mn+ (growing) awesome row items.
 
